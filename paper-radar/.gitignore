@@ -1,0 +1,5 @@
+data/
+digests/
+logs/
+__pycache__/
+*.pyc

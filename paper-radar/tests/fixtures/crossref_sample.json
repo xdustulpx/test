@@ -1,0 +1,569 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 16026,
+  "items": [
+   {
+    "DOI": "10.1109/jssc.2026.3753291",
+    "title": [
+     "A 100.8-dB-SNDR 8.17-\n                    <i>μ</i>\n                    W MASH 2-1 Delta–Sigma Modulator With Charge-Sharing-Canceling CLS"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0002-2906-0077",
+      "authenticated-orcid": false,
+      "given": "Ruiwen",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Xidian University",
+        "place": [
+         "Xi’an, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1240-2878",
+      "authenticated-orcid": false,
+      "given": "Yuhua",
+      "family": "Liang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Xidian University",
+        "place": [
+         "Xi’an, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-4097-5123",
+      "authenticated-orcid": false,
+      "given": "Zhichao",
+      "family": "Tan",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Zhejiang University",
+        "place": [
+         "Hangzhou, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7764-1928",
+      "authenticated-orcid": false,
+      "given": "Zhangming",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Hangzhou Institute of Technology",
+        "place": [
+         "Hangzhou, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "container-title": [
+     "IEEE Journal of Solid-State Circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       25
+      ]
+     ],
+     "date-time": "2026-11-25T20:10:35Z",
+     "timestamp": 1795637435000
+    },
+    "URL": "https://doi.org/10.1109/jssc.2026.3753291",
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/jssc.2026.3754030",
+    "title": [
+     "PipeDCIM: Pipelined Digital CIM Macro With a Design Optimization Framework for High-Performance AI Scenarios"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0000-0003-4814-5420",
+      "authenticated-orcid": false,
+      "given": "Jia",
+      "family": "Chen",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-7361-4914",
+      "authenticated-orcid": false,
+      "given": "Jiancong",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ],
+        "department": [
+         "Department of Electronic and Computer Engineering"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Tin-Chak",
+      "family": "Pang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0009-1225-4239",
+      "authenticated-orcid": false,
+      "given": "Yat-Fong",
+      "family": "Yung",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yi",
+      "family": "Deng",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Anqi",
+      "family": "Yin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0002-7018-0126",
+      "authenticated-orcid": false,
+      "given": "Xiao",
+      "family": "Huo",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0009-0001-4190-006X",
+      "authenticated-orcid": false,
+      "given": "Luhong",
+      "family": "Liang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-2264-0677",
+      "authenticated-orcid": false,
+      "given": "Zhongrui",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Southern University of Science and Technology",
+        "place": [
+         "Shenzhen, China"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-8024-2637",
+      "authenticated-orcid": false,
+      "given": "Chi-Ying",
+      "family": "Tsui",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ],
+        "department": [
+         "ACCESS and the Department of Electronic and Computer Engineering"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-3885-4912",
+      "authenticated-orcid": false,
+      "given": "Kwang-Ting",
+      "family": "Cheng",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ],
+        "department": [
+         "ACCESS and the Department of Electronic and Computer Engineering"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-2228-8829",
+      "authenticated-orcid": false,
+      "given": "Fengbin",
+      "family": "Tu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "The Hong Kong University of Science and Technology",
+        "place": [
+         "Hong Kong, SAR, China"
+        ],
+        "department": [
+         "ACCESS and the Department of Electronic and Computer Engineering"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "container-title": [
+     "IEEE Journal of Solid-State Circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       24
+      ]
+     ],
+     "date-time": "2026-11-24T20:41:00Z",
+     "timestamp": 1795552860000
+    },
+    "URL": "https://doi.org/10.1109/jssc.2026.3754030",
+    "type": "journal-article"
+   },
+   {
+    "DOI": "10.1109/jssc.2026.3755244",
+    "title": [
+     "A Multi-Band Backscatter System With a PVT-Robust Reconfigurable 64-QAM Modulator for Energy-Efficient Wireless Communication"
+    ],
+    "author": [
+     {
+      "ORCID": "https://orcid.org/0009-0009-9605-0582",
+      "authenticated-orcid": false,
+      "given": "Yongling",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Tongji University",
+        "place": [
+         "Shanghai, China"
+        ],
+        "department": [
+         "Department of Electronic Science and Technology"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Zheng",
+      "family": "Qin",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Tongji University",
+        "place": [
+         "Shanghai, China"
+        ],
+        "department": [
+         "Department of Electronic Science and Technology"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-5688-7486",
+      "authenticated-orcid": false,
+      "given": "Lei",
+      "family": "Qiu",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Tongji University",
+        "place": [
+         "Shanghai, China"
+        ],
+        "department": [
+         "Department of Electronic Science and Technology"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-1488-5076",
+      "authenticated-orcid": false,
+      "given": "Patrick P.",
+      "family": "Mercier",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "University of California, San Diego",
+        "place": [
+         "La Jolla, CA, USA"
+        ],
+        "department": [
+         "Department of Electrical and Computer Engineering"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0002-0692-0305",
+      "authenticated-orcid": false,
+      "given": "Miao",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Tongji University",
+        "place": [
+         "Shanghai, China"
+        ],
+        "department": [
+         "Department of Electronic Science and Technology"
+        ]
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "container-title": [
+     "IEEE Journal of Solid-State Circuits"
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2026
+      ]
+     ]
+    },
+    "created": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       24
+      ]
+     ],
+     "date-time": "2026-11-24T20:39:54Z",
+     "timestamp": 1795552794000
+    },
+    "URL": "https://doi.org/10.1109/jssc.2026.3755244",
+    "type": "journal-article"
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

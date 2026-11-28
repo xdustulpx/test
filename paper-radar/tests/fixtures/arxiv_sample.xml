@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/T/uQAEM+KKD/gItdyzbmhkac4B8</id>
+  <title>arXiv Query: search_query=abs:"low dropout" OR abs:"buck converter"&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-11-28T20:34:52Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22low+dropout%22+OR+abs:%22buck+converter%22&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>83</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.16926v1</id>
+    <title>Improved Single-Input Space Vector for DC-Biased Sinusoidal Current Control in Battery Cyclers</title>
+    <updated>2026-11-12T15:15:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.16926v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.16926v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents improvements to the single-input space vector (SISV) concept for current control in a battery cycler based on a two-phase interleaved buck converter. The cycler is controlled to output a dc-biased sinusoidal current, enabling investigation of second-harmonic ripple effects on lithium-ion cell aging. A modified SISV generation scheme is introduced to track current references containing both dc and sinusoidal components, and an impedance-angle compensation method is proposed to decouple the d and q control axes without disturbing dc tracking. A dq phase-portrait visualization method is also introduced to evaluate transient performance for both SISV and proportional-integral-resonant (PIR) control methods. Simulation and experimental results validate dc-biased sinusoidal current tracking using PIR control and SISV control with different decoupling schemes. The phase-portrait framework allows for straightforward evaluation of transient performance for both SISV and PIR control methods and supports controller tuning to obtain desired trajectories. The results demonstrate the feasibility of SISV-based current control as an alternative to PIR control for battery-cycler applications. The proposed improvements support the development of battery cyclers capable of controlling both dc and sinusoidal current components.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-12T15:15:00Z</published>
+    <arxiv:comment>8 pages, 17 figures. Accepted version of a paper presented at the 2026 IEEE Energy Conversion Congress and Expo (ECCE), Vancouver, Canada</arxiv:comment>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Manveer Aujla</name>
+    </author>
+    <author>
+      <name>Philip Lewoc</name>
+    </author>
+    <author>
+      <name>Harminderjit S. Toor</name>
+    </author>
+    <author>
+      <name>Ahmad Ali</name>
+    </author>
+    <author>
+      <name>Caniggia Viana</name>
+    </author>
+    <author>
+      <name>Narayan C. Kar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.38201v1</id>
+    <title>From Natural Language to Real Schematics: An Automated Workflow for Power Electronics Schematic Synthesis</title>
+    <updated>2026-10-28T02:52:01Z</updated>
+    <link href="https://arxiv.org/abs/2610.38201v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.38201v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Designing power electronics converters traditionally requires intensive human expertise across topology sizing, commercial component selection, circuit simulation verification, and schematic drafting. While Large Language Models (LLMs) show promise in electronic design automation (EDA), applying standalone LLMs directly to board-level power electronics schematic synthesis suffers from severe engineering hallucinations, including inaccurate analytical sizing, fabricated or mismatched component part numbers, violated voltage derating margins, and broken topological connectivity. In this paper, we propose a Bounded Dual-Loop Automated Schematic Synthesis Framework that translates natural language specifications into verified, editable KiCad schematics and manufacturing deliverables. Our workflow integrates six stages across three functional columns: (1) requirement parsing and knowledge-driven power stage synthesis covering non-isolated (Buck, Boost) and isolated/resonant (Flyback, DAB, half-bridge LLC) topologies; (2) contract- and evidence-coordinated component selection grounded in distributor APIs and OEM datasheets, coupled with closed-loop ngspice transient verification and stress feedback; and (3) modular control hardware integration and multi-format deliverable generation featuring native KiCad netlist round-trip verification. End-to-end case studies on a 24-36V to 12V,2A Buck converter (29 positions, 83 verified terminals) and an isolated 48V to 24V, 0.5A, Dual-Active Bridge (DAB) converter (87 positions, 341 verified terminals), alongside comparative evaluations against a Vanilla LLM baseline, demonstrate that our framework improves component verification coverage from 22.2 to 98.6, nominal value consistency from 0 to 97.7, and SPICE simulation pass rates from 0 to 100.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-28T02:52:01Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Bowen Su</name>
+    </author>
+    <author>
+      <name>Huan Chen</name>
+    </author>
+    <author>
+      <name>Jiahua Ying</name>
+    </author>
+    <author>
+      <name>Ran Ou</name>
+    </author>
+    <author>
+      <name>Weilong Chen</name>
+    </author>
+    <author>
+      <name>Li Xue</name>
+    </author>
+    <author>
+      <name>Kai Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.28923v1</id>
+    <title>Experimental Characterization of SMD Inductors for Cryogenic Power Conversion at 4 K</title>
+    <updated>2026-10-20T20:57:09Z</updated>
+    <link href="https://arxiv.org/abs/2610.28923v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.28923v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the increasing complexity and scalability demands of cryogenic electronic systems, such as quantum computing platforms, conversion of power within the cryogenic environment has become a primary concern. Magnetic inductors are among the key components affecting converter performance, as their electrical and magnetic properties can change significantly at low temperatures. In this paper, five commercially available Vishay SMD power inductors are experimentally characterized down to 4 K: DC resistance is measured continuously during cooldown, while frequency-dependent AC inductance and resistance are measured up to 2 MHz at both room temperature and 4 K. The results show substantial DC resistance reductions of 25x-58x at 4 K, while the inductance degrades by only about 5-5.5%. Although cryogenic operation slightly increases the AC resistance (due to the intensified skin effect) and raises core losses, converter-level analysis shows an inductor-only efficiency improvement of approximately 5.3-6.9 percentage points at 1 A, and up to 22.8 points at 3 A. The measured frequency-dependent impedance of each inductor is imported into Cadence and a complete single-phase 24 V-to-1 V buck converter with GaN power devices is simulated at 1, 2, and 3 A at 4 K. The full-converter efficiency at 4 K is shown to improve by 3.0-5.2 percentage points at 1 A and by up to 22.5 points at 3 A for the AC-characterized devices. These findings indicate that commercially available off-the-shelf power inductors remain operationally viable under cryogenic conditions and can simultaneously increase inductor efficiency and reduce the overall power loss in cryogenic power conversion systems.</summary>
+    <category term="eess.SY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-20T20:57:09Z</published>
+    <arxiv:primary_category term="eess.SY"/>
+    <author>
+      <name>Rami Rasheedi</name>
+    </author>
+    <author>
+      <name>Umeshkumar Patel</name>
+    </author>
+    <author>
+      <name>Jonathan Baldwin</name>
+    </author>
+    <author>
+      <name>Antonino Miceli</name>
+    </author>
+    <author>
+      <name>Inna Partin-Vaisband</name>
+    </author>
+  </entry>
+</feed>

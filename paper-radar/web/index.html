@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>论文雷达</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#fff;--ink:#16181d;--mute:#5d636e;--line:#e3e4e8;--acc:#1f5fd6;--acc-bg:#e9f0fd;--warm:#c2410c;--star:#e0a100}
+@media(prefers-color-scheme:dark){:root{--bg:#121316;--panel:#1a1b1f;--ink:#e9eaee;--mute:#9da3ad;--line:#2b2d33;--acc:#7aa7ff;--acc-bg:#1d2a45;--warm:#fb923c;--star:#f5c542}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Noto Sans SC",sans-serif}
+a{color:inherit}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;padding:22px max(4vw,16px) 14px;border-bottom:1px solid var(--line)}
+h1{font-size:28px;letter-spacing:-.02em;margin:0}
+#stats{color:var(--mute);font-size:14px}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;max-width:1180px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+aside h2{font-size:13px;color:var(--mute);font-weight:600;margin:18px 0 6px}
+aside h2:first-child{margin-top:0}
+.nav button{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:7px 10px;font:inherit;color:var(--ink);cursor:pointer}
+.nav button:hover{background:var(--line)}
+.nav button[aria-pressed=true]{background:var(--acc-bg);color:var(--acc);font-weight:600}
+.nav .n{color:var(--mute);font-variant-numeric:tabular-nums;font-weight:400}
+.nav .n b{color:var(--warm);font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.bar input{flex:1 1 220px;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.bar select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+#count{color:var(--mute);font-size:14px;margin:0 0 8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 14px}
+.card.read{opacity:.62}
+.sc{grid-row:span 3;text-align:center;font-variant-numeric:tabular-nums}
+.sc b{display:block;font-size:20px;line-height:1.1}
+.sc span{font-size:12px;color:var(--mute)}
+.t{font-size:16px;font-weight:600;line-height:1.35;text-decoration:none}
+.t:hover{text-decoration:underline}
+.meta{font-size:13px;color:var(--mute)}
+.kw{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.kw span{font-size:12px;background:var(--acc-bg);color:var(--acc);border-radius:4px;padding:1px 6px}
+.acts{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+.acts button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:4px 12px;min-height:32px;cursor:pointer}
+.acts button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.acts .star[aria-pressed=true]{background:none;color:var(--star);border-color:var(--star)}
+details{grid-column:2;font-size:14px;color:var(--mute)}
+details summary{cursor:pointer;font-size:13px}
+.empty{padding:40px 10px;text-align:center;color:var(--mute)}
+.more{display:block;margin:10px auto;font:inherit;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}
+.md h1{font-size:24px;margin:0 0 6px}.md h2{font-size:18px;margin:22px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+.md ul{padding-left:18px}.md li{margin-bottom:12px}.md blockquote{margin:4px 0 0;color:var(--mute);font-size:14px}
+.md table{border-collapse:collapse;margin:8px 0}.md td,.md th{border:1px solid var(--line);padding:4px 10px;text-align:left}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}aside{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}aside .digests{display:none}}
+</style>
+</head>
+<body>
+<header><h1>论文雷达</h1><div id="stats">加载中…</div></header>
+<div class="app">
+  <aside>
+    <div><h2>方向</h2><div class="nav" id="topics"></div></div>
+    <div><h2>状态</h2><div class="nav" id="states"></div></div>
+    <div class="digests"><h2>每日摘要</h2><div class="nav" id="digests"></div></div>
+  </aside>
+  <main>
+    <div id="listView">
+      <div class="bar">
+        <input id="q" type="search" placeholder="搜索标题、摘要或作者" aria-label="搜索">
+        <select id="sort" aria-label="排序"><option value="score">按相关度</option><option value="date">按发表日期</option><option value="seen">按发现日期</option></select>
+      </div>
+      <p id="count"></p>
+      <div id="list"></div>
+      <button class="more" id="more" hidden>加载更多</button>
+    </div>
+    <div id="mdView" class="md" hidden></div>
+  </main>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const F={topic:'',state:'new',starred:false,q:'',sort:'score',offset:0,digest:null};
+const STATES=[['new','未读'],['want','想读'],['read','已读'],['','全部'],['star','★ 收藏']];
+let topics=[],items=[],total=0;
+const api=async(p,opt)=>{const r=await fetch(p,opt);if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||r.status);return r.headers.get('content-type').includes('json')?r.json():r.text()};
+const post=(p,b)=>api(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
+
+async function loadSide(){
+  const [t,s,d]=await Promise.all([api('/api/topics'),api('/api/stats'),api('/api/digests')]);
+  topics=t;
+  $('topics').innerHTML=[{id:'',name:'全部方向'}].concat(t).map(x=>`<button data-topic="${esc(x.id)}" aria-pressed="${F.topic===x.id&&!F.digest}"><span>${esc(x.name)}</span>${x.id?`<span class="n">${x.new?`<b>${x.new}</b> / `:''}${x.total}</span>`:''}</button>`).join('');
+  $('states').innerHTML=STATES.map(([k,n])=>`<button data-state="${k}" aria-pressed="${(k==='star'?F.starred:!F.starred&&F.state===k)&&!F.digest}">${n}</button>`).join('');
+  $('digests').innerHTML=d.length?d.slice(0,14).map(x=>`<button data-digest="${esc(x)}" aria-pressed="${F.digest===x}">${esc(x)}</button>`).join(''):'<p class="meta" style="padding:0 10px">还没有摘要</p>';
+  const lr=s.last_run;
+  $('stats').textContent=`库中 ${s.papers} 篇 · 相关度阈值 ${s.min_score}`+(lr?` · 上次抓取 ${lr.started.replace('T',' ').slice(0,16)}，新增 ${lr.inserted} 篇`+(JSON.parse(lr.errors).length?'（有来源失败）':''):' · 还没抓取过，先运行 python3 -m radar run');
+}
+function card(p){
+  const kws=[...new Set(Object.values(p.matched).flat())];
+  const au=p.authors.slice(0,4).join(', ')+(p.authors.length>4?' 等':'');
+  const tn=(topics.find(t=>t.id===p.best_topic)||{}).name||'';
+  return `<article class="card${p.state==='read'?' read':''}" data-uid="${esc(p.uid)}">
+    <div class="sc"><b>${esc(p.score)}</b><span>相关度</span></div>
+    <a class="t" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>
+    <div class="meta">${esc([p.venue,p.published,au].filter(Boolean).join(' · '))}</div>
+    <div class="kw">${tn?`<span style="background:none;padding-left:0">${esc(tn)}</span>`:''}${kws.map(k=>`<span>${esc(k)}</span>`).join('')}</div>
+    ${p.abstract?`<details><summary>摘要</summary><p>${esc(p.abstract)}</p></details>`:''}
+    <div class="acts">
+      <button data-act="want" aria-pressed="${p.state==='want'}">想读</button>
+      <button data-act="read" aria-pressed="${p.state==='read'}">已读</button>
+      <button class="star" data-act="star" aria-pressed="${p.starred}" aria-label="收藏">★</button>
+      ${p.pdf_url?`<a class="meta" href="${esc(p.pdf_url)}" target="_blank" rel="noopener">PDF</a>`:''}
+    </div></article>`;
+}
+async function loadList(append){
+  if(!append){F.offset=0;items=[]}
+  const qs=new URLSearchParams({sort:F.sort,offset:F.offset,limit:40});
+  if(F.topic)qs.set('topic',F.topic);if(F.q)qs.set('q',F.q);
+  if(F.starred)qs.set('starred','1');else if(F.state)qs.set('state',F.state);
+  try{const r=await api('/api/papers?'+qs);total=r.total;items=items.concat(r.items)}
+  catch(e){$('list').innerHTML=`<div class="empty">加载失败：${esc(e.message)}</div>`;return}
+  $('count').textContent=`共 ${total} 篇`;
+  $('list').innerHTML=items.length?items.map(card).join(''):'<div class="empty">这里还没有论文。换个筛选条件，或者先运行一次 python3 -m radar run。</div>';
+  $('more').hidden=items.length>=total;
+}
+function renderMd(md){
+  const inl=s=>esc(s).replace(/\*\*\[(.+?)\]\((https?:[^)]+)\)\*\*/g,'<a href="$2" target="_blank" rel="noopener"><b>$1</b></a>').replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+  let h='',inList=false,tbl=[];
+  const flushT=()=>{if(tbl.length){h+='<table>'+tbl.filter(r=>!/^\|[-| ]+\|$/.test(r)).map((r,i)=>'<tr>'+r.slice(1,-1).split('|').map(c=>i?`<td>${inl(c.trim())}</td>`:`<th>${inl(c.trim())}</th>`).join('')+'</tr>').join('')+'</table>';tbl=[]}};
+  for(const line of md.split('\n')){
+    if(line.startsWith('|')){tbl.push(line.trim());continue}flushT();
+    if(line.startsWith('- ')){if(!inList){h+='<ul>';inList=true}h+='<li>'+inl(line.slice(2));continue}
+    if(/^\s{2}> /.test(line)){h+='<blockquote>'+inl(line.trim().slice(2))+'</blockquote>';continue}
+    if(/^\s{2}\S/.test(line)){h+='<br>'+inl(line.trim());continue}
+    if(inList&&!line.trim()){continue}
+    if(inList){h+='</ul>';inList=false}
+    if(line.startsWith('## '))h+=`<h2>${inl(line.slice(3))}</h2>`;else if(line.startsWith('# '))h+=`<h1>${inl(line.slice(2))}</h1>`;else if(line.trim())h+=`<p>${inl(line)}</p>`;
+  }
+  flushT();if(inList)h+='</ul>';return h;
+}
+async function show(){
+  $('listView').hidden=!!F.digest;$('mdView').hidden=!F.digest;
+  if(F.digest){try{$('mdView').innerHTML=renderMd(await api('/api/digests/'+F.digest))}catch(e){$('mdView').innerHTML=`<div class="empty">${esc(e.message)}</div>`}}
+  else await loadList();
+  loadSide();
+}
+document.querySelector('aside').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if('topic'in b.dataset){F.topic=b.dataset.topic;F.digest=null}
+  if('state'in b.dataset){const k=b.dataset.state;F.starred=k==='star';if(k!=='star')F.state=k;F.digest=null}
+  if('digest'in b.dataset)F.digest=b.dataset.digest;
+  show();
+});
+$('list').addEventListener('click',async e=>{
+  const b=e.target.closest('button[data-act]');if(!b)return;
+  const uid=b.closest('.card').dataset.uid,p=items.find(x=>x.uid===uid),act=b.dataset.act;
+  try{
+    if(act==='star'){p.starred=!p.starred;await post('/api/papers/star',{uid,starred:p.starred})}
+    else{const st=p.state===act?'new':act;await post('/api/papers/state',{uid,state:st});p.state=st}
+    b.closest('.card').outerHTML=card(p);loadSide();
+  }catch(err){b.textContent='失败，重试'}
+});
+let tq;$('q').addEventListener('input',e=>{clearTimeout(tq);tq=setTimeout(()=>{F.q=e.target.value.trim();loadList()},250)});
+$('sort').addEventListener('change',e=>{F.sort=e.target.value;loadList()});
+$('more').addEventListener('click',()=>{F.offset=items.length;loadList(true)});
+show();
+}
+</script>
+</body>
+</html>

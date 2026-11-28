@@ -1,0 +1,204 @@
+{
+  "db_path": "data/radar.sqlite3",
+  "digest_dir": "digests",
+  "lookback_days": 7,
+  "min_score": 4,
+  "sources": {
+    "arxiv": {
+      "enabled": true,
+      "max_results": 300
+    },
+    "crossref": {
+      "enabled": true,
+      "rows_per_journal": 300,
+      "journals": [
+        {
+          "name": "IEEE JSSC",
+          "issn": "0018-9200"
+        },
+        {
+          "name": "IEEE TCAS-I",
+          "issn": "1549-8328"
+        },
+        {
+          "name": "IEEE TCAS-II",
+          "issn": "1549-7747"
+        },
+        {
+          "name": "IEEE TPEL",
+          "issn": "0885-8993"
+        },
+        {
+          "name": "IEEE SSC-L",
+          "issn": "2573-9603"
+        },
+        {
+          "name": "IEEE OJ-SSCS",
+          "issn": "2644-1349"
+        },
+        {
+          "name": "IEEE JESTPE",
+          "issn": "2168-6777"
+        }
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "ldo",
+      "name": "LDO 线性稳压器",
+      "keywords": [
+        ["low-dropout", 5],
+        ["LDO", 5],
+        ["digital LDO", 3],
+        ["DLDO", 5],
+        ["linear regulator", 4]
+      ],
+      "supporting": [
+        ["capacitor-less", 3],
+        ["capless", 3],
+        ["output-capacitorless", 4],
+        ["PSRR", 3],
+        ["power supply rejection", 3],
+        ["load transient", 2]
+      ]
+    },
+    {
+      "id": "dcdc",
+      "name": "Buck/Boost DC-DC",
+      "keywords": [
+        ["buck converter", 5],
+        ["boost converter", 5],
+        ["buck-boost", 5],
+        ["DC-DC converter", 5],
+        ["DC-DC", 3],
+        ["switching regulator", 4],
+        ["voltage regulator", 2],
+        ["hybrid converter", 3],
+        ["integrated voltage regulator", 4],
+        ["IVR", 3],
+        ["PMIC", 4],
+        ["power management", 3]
+      ],
+      "supporting": [
+        ["multiphase", 3],
+        ["light-load efficiency", 3],
+        ["inductor current", 2]
+      ]
+    },
+    {
+      "id": "control",
+      "name": "电流模与 COT 控制",
+      "keywords": [
+        ["current-mode", 4],
+        ["current mode control", 5],
+        ["peak current", 3],
+        ["valley current", 3],
+        ["constant on-time", 5],
+        ["COT", 3],
+        ["ripple-based", 3],
+        ["hysteretic", 3],
+        ["slope compensation", 4],
+        ["subharmonic", 3],
+        ["loop compensation", 3],
+        ["type-III", 3]
+      ],
+      "supporting": [
+        ["fast transient", 2],
+        ["transient response", 2]
+      ]
+    },
+    {
+      "id": "harvest",
+      "name": "能量收集",
+      "needs_context": true,
+      "keywords": [
+        ["energy harvesting", 5],
+        ["energy harvester", 5],
+        ["MPPT", 4],
+        ["maximum power point", 4],
+        ["RF energy", 3]
+      ],
+      "supporting": [
+        ["cold-start", 3],
+        ["thermoelectric", 3],
+        ["piezoelectric", 3],
+        ["triboelectric", 3],
+        ["photovoltaic", 2],
+        ["self-powered", 2]
+      ]
+    },
+    {
+      "id": "ref",
+      "name": "基准与保护电路",
+      "keywords": [
+        ["bandgap reference", 5],
+        ["bandgap voltage reference", 2],
+        ["BGR", 4],
+        ["voltage reference", 5],
+        ["current reference", 4],
+        ["overcurrent protection", 4],
+        ["over-current", 4],
+        ["undervoltage lockout", 4],
+        ["UVLO", 4],
+        ["power-on reset", 4],
+        ["thermal shutdown", 3]
+      ],
+      "supporting": [
+        ["curvature compensation", 3],
+        ["temperature coefficient", 3],
+        ["OCP", 2],
+        ["soft-start", 3]
+      ]
+    }
+  ],
+  "context_keywords": [
+    ["CMOS", 1],
+    ["fully integrated", 2],
+    ["on-chip", 1],
+    ["integrated circuit", 1],
+    ["nm", 1],
+    ["silicon", 1],
+    ["GaN", 1],
+    ["converter", 1],
+    ["rectifier", 1],
+    ["charge pump", 1],
+    ["power management", 1],
+    ["ultra-low-power", 1]
+  ],
+  "negative_keywords": [
+    ["power grid", -6],
+    ["microgrid", -6],
+    ["distribution network", -6],
+    ["wind turbine", -4],
+    ["power system stability", -4],
+    ["electric vehicle", -2],
+    ["motor drive", -3],
+    ["inverter", -1],
+    ["HVDC", -6],
+    ["grid-connected", -6],
+    ["deep learning", -1],
+    ["neural network", -1],
+    ["NOMA", -6],
+    ["RIS", -6],
+    ["outage", -4],
+    ["beamforming", -4],
+    ["SWIPT", -4],
+    ["wide-bandgap", -8]
+  ],
+  "arxiv_query_terms": [
+    "low dropout",
+    "LDO",
+    "linear regulator",
+    "buck converter",
+    "boost converter",
+    "DC-DC converter",
+    "switching regulator",
+    "constant on-time",
+    "current-mode control",
+    "energy harvesting",
+    "bandgap reference",
+    "voltage reference",
+    "power management IC"
+  ]
+}
